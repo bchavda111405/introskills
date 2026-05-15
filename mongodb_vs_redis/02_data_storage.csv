@@ -1,0 +1,6 @@
+Feature,MongoDB,Redis
+Storage location,Disk,RAM (memory)
+Persistence,Yes by default,Optional (RDB / AOF)
+Data format,BSON documents,"Strings, lists, sets, hashes, sorted sets"
+Nested data,Yes supports nested objects,Limited
+Max data size,Very large (TB scale),Limited by RAM

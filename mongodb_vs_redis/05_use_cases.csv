@@ -1,0 +1,13 @@
+Use Case,MongoDB,Redis
+User profiles,Yes,No
+Product catalog,Yes,No
+Order history,Yes,No
+Caching,No,Yes
+Session storage,No,Yes
+Shopping cart,No,Yes
+Real-time counters,No,Yes
+Rate limiting,No,Yes
+Leaderboards,No,Yes
+Message queue,No,Yes
+Full-text search,Yes,No
+Analytics/reporting,Yes,No

@@ -1,0 +1,5 @@
+Feature,MongoDB,Redis
+Authentication,Yes,Yes
+Role-based access,Yes,Limited
+TLS/SSL,Yes,Yes
+Encryption at rest,Yes,Yes (Enterprise)

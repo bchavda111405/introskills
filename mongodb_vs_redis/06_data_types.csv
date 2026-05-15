@@ -1,0 +1,10 @@
+Data Type,MongoDB,Redis
+String,Yes,Yes
+Number,Yes,Yes
+Boolean,Yes,Yes
+Array,Yes,Yes (lists)
+Object/Map,Yes,Yes (hashes)
+Nested objects,Yes,No
+Sets,No,Yes
+Sorted sets,No,Yes
+Geo data,Yes,Yes

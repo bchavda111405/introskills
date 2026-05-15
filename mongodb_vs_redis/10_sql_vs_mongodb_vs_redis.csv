@@ -1,0 +1,10 @@
+Feature,SQL (MySQL),MongoDB,Redis
+Type,Relational,Document,Key-value
+Schema,Fixed,Flexible,None
+Storage,Disk,Disk,Memory
+Query,SQL,MQL,Commands
+Joins,Yes,Limited,No
+Transactions,Yes,Yes,Limited
+Speed,Medium,Fast,Ultra-fast
+Scalability,Vertical,Horizontal,Horizontal
+Best for,Structured data,Flexible data,Speed & cache

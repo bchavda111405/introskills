@@ -1,0 +1,5 @@
+Feature,MongoDB,Redis
+Read speed,Fast,Extremely fast
+Write speed,Fast,Extremely fast
+Latency,Low,Sub-millisecond
+Best for,Complex queries,Simple fast lookups

@@ -1,0 +1,8 @@
+Feature,MongoDB,Redis
+Type,Document database,In-memory key-value store
+Data format,JSON-like BSON documents,Key-value pairs
+Storage,Disk (persistent),Memory (in-memory)
+Primary use,Main database,Cache / sessions / queues
+Speed,Fast,Ultra-fast
+Schema,Flexible / schema-less,No schema
+Query language,MongoDB Query Language (MQL),Simple commands

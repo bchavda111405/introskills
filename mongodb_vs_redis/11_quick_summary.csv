@@ -1,0 +1,6 @@
+Point,MongoDB,Redis
+Think of it as,Main database,Speed layer
+Role in app,System of record,Cache + sessions
+Data lifetime,Permanent,Temporary
+Strength,Rich queries + flexibility,Raw speed
+Weakness,Slower than Redis,Limited memory

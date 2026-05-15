@@ -1,0 +1,11 @@
+Scenario,Choose MongoDB,Choose Redis
+Need permanent storage,Yes,No
+Need ultra-fast access,No,Yes
+Complex queries needed,Yes,No
+Need caching layer,No,Yes
+Data changes frequently,Yes,Yes
+Need data expiry (TTL),No,Yes
+Need rich data modeling,Yes,No
+Need pub/sub messaging,No,Yes
+Need full-text search,Yes,No
+Limited memory budget,Yes,No

@@ -1,0 +1,7 @@
+Operation,MongoDB,Redis
+Insert data,"db.users.insertOne({...})","SET key value"
+Get data,"db.users.find({name:'Alice'})","GET key"
+Update data,"db.users.updateOne({...},{...})","SET key newvalue"
+Delete data,"db.users.deleteOne({...})","DEL key"
+Expire data,Not default,EXPIRE key seconds
+Increment,$inc operator,INCR key

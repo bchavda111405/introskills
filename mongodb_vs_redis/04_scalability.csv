@@ -1,0 +1,5 @@
+Feature,MongoDB,Redis
+Horizontal scaling,Yes (sharding),Yes (Redis Cluster)
+Vertical scaling,Yes,Yes
+Replication,Yes (replica sets),Yes (master-slave)
+Clustering,Yes,Yes
